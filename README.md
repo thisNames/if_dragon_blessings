@@ -1,3 +1,7 @@
+# 注意：此项目已无限期停更，并且已将此项目单独迁移成新项目 [Element Combat](https://github.com/thisNames/elementcombat) 做后续的更新和重构；
+
+---
+
 # If Dragon Blessings（龙之祝福）
 
 一个 Minecraft Forge 1.20.1 模组，为玩家提供三种「龙的祝福」攻击方式。
